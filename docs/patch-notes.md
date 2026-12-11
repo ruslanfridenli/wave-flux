@@ -14,3 +14,4 @@
 - patch 19 — wave flux — token vitals
 - patch 20 — wave flux — token vitals
 - patch 21 — wave flux — token vitals
+- patch 22 — wave flux — token vitals
