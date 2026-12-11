@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wave Flux — Token Vitals</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1>⚕ wave flux — token vitals</h1><nav class="lang"><button data-lang="en" class="on">EN</button><button data-lang="de">DE</button></nav></header>
+<main><aside class="panel">
+<section><h2 data-i="check">Check token</h2>
+<label><span data-i="addr">Contract / pair address</span><input type="text" id="addr" placeholder="0x… or token mint…" spellcheck="false"></label>
+<div class="btncol"><button id="go" class="primary" data-i="go">▶ Analyze</button>
+<button id="demo" data-i="demo">⚄ Demo token</button></div></section>
+<section class="stats"><span data-i="score">Risk score</span> <b id="score">—</b></section>
+<div class="note" data-i="disc">Heuristic risk gauge only — not a security audit. Always verify on-chain.</div>
+</aside><div class="stage"><canvas id="cv"></canvas><div id="report" class="report"></div></div></main>
+<script src="app.js"></script></body></html>
