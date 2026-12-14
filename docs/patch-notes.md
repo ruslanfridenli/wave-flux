@@ -42,3 +42,4 @@
 - patch 47 — wave flux — token vitals
 - patch 48 — wave flux — token vitals
 - patch 1 — wave flux — token vitals
+- patch 2 — wave flux — token vitals
