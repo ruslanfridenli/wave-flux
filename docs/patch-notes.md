@@ -299,3 +299,4 @@
 - patch 56 — wave flux — token vitals
 - patch 57 — wave flux — token vitals
 - patch 58 — wave flux — token vitals
+- patch 59 — wave flux — token vitals
