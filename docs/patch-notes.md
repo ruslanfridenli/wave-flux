@@ -486,3 +486,4 @@
 - patch 84 — wave flux — token vitals
 - patch 85 — wave flux — token vitals
 - patch 87 — wave flux — token vitals
+- patch 88 — wave flux — token vitals
