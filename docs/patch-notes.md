@@ -459,3 +459,4 @@
 - patch 52 — wave flux — token vitals
 - patch 58 — wave flux — token vitals
 - patch 59 — wave flux — token vitals
+- patch 60 — wave flux — token vitals
